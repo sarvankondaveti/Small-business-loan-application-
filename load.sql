@@ -1,0 +1,10 @@
+COPY address (add_id, street_name, city, zipcode) FROM 'D:\Project\Milestone2\Data\Address.csv' WITH CSV HEADER;
+COPY customers (customer_id, first_name, last_name) FROM 'D:\Project\Milestone2\Data\Customers.csv' WITH CSV HEADER;
+COPY ingredient (ing_name, ing_weight, ing_price) FROM 'D:\Project\Milestone2\Data\ingredient.csv' WITH CSV HEADER;
+COPY inventory (ing_name, quantity) FROM 'D:\Project\Milestone2\Data\Inventory.csv' WITH CSV HEADER;
+COPY item (item_id, item_name, item_cat, item_size, item_price) FROM 'D:\Project\Milestone2\Data\item.csv' WITH CSV HEADER;
+COPY recipe (row_id, item_id, ing_name, quantity) FROM 'D:\Project\Milestone2\Data\recipe.csv' WITH CSV HEADER;
+COPY orders (row_id, order_id, customer_id, order_date, item_id, quantity, delivery, add_id) FROM 'D:\Project\Milestone2\Data\orders.csv' WITH CSV HEADER;
+COPY staff (staff_id, first_name, last_name, position, hourly_pay) FROM 'D:\Project\Milestone2\Data\staff.csv' WITH CSV HEADER;
+COPY shift (shift_id, day, start_time, end_time) FROM 'D:\Project\Milestone2\Data\shift.csv' WITH CSV HEADER;
+COPY roster (row_id, roster_id, date, shift_id, staff_id) FROM 'D:\Project\Milestone2\Data\roster.csv' WITH CSV HEADER;
